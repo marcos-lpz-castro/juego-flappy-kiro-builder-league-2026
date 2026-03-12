@@ -1,0 +1,23 @@
+{
+  "name": "flappy-kiro",
+  "version": "1.0.0",
+  "description": "Flappy Bird clone game featuring Ghosty the ghost",
+  "main": "game.js",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "minify": "terser game.js -o game.min.js -c -m",
+    "deploy:netlify": "netlify deploy --prod",
+    "deploy:vercel": "vercel --prod"
+  },
+  "keywords": [
+    "game",
+    "flappy-bird",
+    "canvas",
+    "javascript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "terser": "^5.16.0"
+  }
+}
